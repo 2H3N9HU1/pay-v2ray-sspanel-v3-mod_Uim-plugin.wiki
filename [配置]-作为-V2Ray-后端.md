@@ -1,22 +1,4 @@
-      <h1 class="flex-auto min-width-0 mb-2 mb-md-0 mr-0 mr-md-2 gh-header-title">[配置] 作为 V2Ray 后端</h1>
-
-        <div class="mt-0 mt-lg-1 flex-shrink-0 gh-header-actions">
-          <a href="https://github.com/v2rayv3/pay-v2ray-sspanel-v3-mod_Uim-plugin/wiki/%5B%E9%85%8D%E7%BD%AE%5D-%E4%BD%9C%E4%B8%BA-V2Ray-%E5%90%8E%E7%AB%AF#wiki-pages-box" class="d-md-none ">Jump to bottom</a>
-
-        </div>
-    </div>
-
-    <div class="mt-2 mt-md-1 pb-3 gh-header-meta">
-      Rico edited this page <relative-time datetime="2019-10-31T05:44:48Z" class="no-wrap">Oct 31, 2019</relative-time>
-      ·
-      <a href="https://github.com/v2rayv3/pay-v2ray-sspanel-v3-mod_Uim-plugin/wiki/%5B%E9%85%8D%E7%BD%AE%5D-%E4%BD%9C%E4%B8%BA-V2Ray-%E5%90%8E%E7%AB%AF/_history" class="muted-link">
-        18 revisions
-      </a>
-    </div>
-
-  <div id="wiki-content" class="d-flex flex-column flex-md-row">
-    <div id="wiki-body" class="mt-4 flex-auto min-width-0 gollum-markdown-content">
-        <div class="markdown-body">
+      <div class="markdown-body">
           <p>作为 V2Ray 后端支持 TCP、KCP、WS 等协议。</p>
 <p>WS + TLS，TLS 可以自动配置 (由 acme.sh 提供)。</p>
 <p>如果需要 Caddy 或者 Nginx 来反向代理，请将第一个端口设定为 0，让程序切成本地监听。</p>
@@ -142,5 +124,3 @@
 <p>再通过 docker-compose 安装后端，使用 Caddy_V2ray。</p>
 <p>此时测试连接该节点，如连接正常则表示证书申请成功且启动成功，此时可以继续下方的步骤。</p>
 <p>登录你的域名解析服务商，将 cdn.gov.com 指向由 CDN 服务商提供的 CNAME 域名。</p>
-
-        </div>

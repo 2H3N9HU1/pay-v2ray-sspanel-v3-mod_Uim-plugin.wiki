@@ -1,9 +1,3 @@
-      <div class="markdown-body">
-          <p>作为 V2Ray 后端支持 TCP、KCP、WS 等协议。</p>
-<p>WS + TLS，TLS 可以自动配置 (由 acme.sh 提供)。</p>
-<p>如果需要 Caddy 或者 Nginx 来反向代理，请将第一个端口设定为 0，让程序切成本地监听。</p>
-<p>V2Ray 的 Grpc API 接口默认是 2333 (这 2333 不是连接端口)。</p>
-<h2>
 <a id="user-content-注意" class="anchor" href="https://github.com/v2rayv3/pay-v2ray-sspanel-v3-mod_Uim-plugin/wiki/%5B%E9%85%8D%E7%BD%AE%5D-%E4%BD%9C%E4%B8%BA-V2Ray-%E5%90%8E%E7%AB%AF#%E6%B3%A8%E6%84%8F" aria-hidden="true"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>注意</h2>
 <p><strong>该 WIKI 的维护者并不是文科生或者专业的文案工作者，因此该 WIKI 可能晦涩难懂。</strong></p>
 <p><strong>但是当你无法理解文档中的部分内容时，在向任何人提问之前，你应该先尝试以每秒 2 字的速度逐字大声朗读文档、这会帮助你耐心地阅读文档。</strong></p>
